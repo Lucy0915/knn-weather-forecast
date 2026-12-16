@@ -1,0 +1,31 @@
+# Python / environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local data and generated models (keep directory markers)
+data/raw/**
+!data/raw/asos/
+!data/raw/asos/.gitkeep
+!data/raw/kma_forecast/
+!data/raw/kma_forecast/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/predictions/*
+!data/predictions/.gitkeep
+models/*
+!models/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
