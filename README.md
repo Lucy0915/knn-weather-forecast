@@ -1,8 +1,9 @@
-# KNN Study 01 — Weather Forecast
+# KNN Study 01 — 대전 날씨 데이터를 머신러닝 해보기
 
-기상 관측 데이터 기반 지역별 기상 예측 및 예측 오차 분석
+> 부제 : 기상 관측 데이터 기반 지역별 기상 예측 및 예측 오차 분석
 
-기상청의 과거 기상 관측 데이터를 활용하여 K-Nearest Neighbors(KNN)의 분류·회귀 원리를 학습하고, 대전 지역의 향후 7일간 기상 상태를 예측하는 학습형 프로젝트이다. 예측 결과를 기상청 공식 예보 및 실제 관측값과 비교한다.
+본 프로젝트는 직접 기상청의 과거 기상 관측 데이터를 수집 및 활용하여 K-Nearest Neighbors(KNN)의 분류, 회귀 원리를 학습하고, 대전 지역의 향후 7일간 기상 상태를 예측하는 학습형 프로젝트이다. 
+예측 결과를 기상청 공식 예보 및 실제 관측값과 비교한다.
 
 ## Project Scope
 
@@ -33,7 +34,7 @@
 - [Development post template](docs/templates/POST_TEMPLATE.md)
 - [Data policy](data/README.md)
 
-## Environment Setup (Ubuntu)
+## Environment Setup (Ubuntu Linux 24.04 기준)
 
 ```bash
 python3 -m venv .venv

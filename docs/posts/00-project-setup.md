@@ -18,30 +18,41 @@ KNN 알고리즘을 단순 예제로 학습하는 것을 넘어, 직접 기상 �
 
 ## 4. 환경 구성 계획
 
-Ubuntu + VS Code + Python venv + Jupyter Notebook + Git/GitHub를 사용한다. 구체적인 설치 결과와 버전은 직접 실행한 후 아래에 기록한다.
+Ubuntu/Window11 + VS Code + Python venv + Jupyter Notebook + Git/GitHub를 사용한다. 구체적인 설치 결과와 버전은 아래와 같다.
 
 | 항목 | 실제 확인 결과 |
 | --- | --- |
-| OS | 미확인 |
-| Python | 미확인 |
-| Git | 미확인 |
-| 가상환경 및 커널 | 미확인 |
-| 패키지 버전 | 미확인 |
+| OS | Ubuntu Linux 24.04 |
+| Python | 3.12.3 |
+| Git | [Lucy0915/knn-weather-forecast](https://github.com/Lucy0915/knn-weather-forecast.git) |
+| 가상환경 및 커널 | [.venv](../../.venv) |
+| 패키지 버전 | [reqiurement.lock.txt](../../requirements.lock.txt) |
 
 ## 5. 실행 과정 및 결과
 
-<!-- 실제 실행한 명령어, 출력, 문제 상황을 기록한다. -->
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip check
+python -m pip freeze > requirements.lock.txt
+```
+- 실행완료
 
 ## 6. 시행착오 및 새롭게 학습한 내용
 
-<!-- 직접 이해한 개념과 문제 해결 근거를 기록한다. -->
+```bash
+python -m pip freeze > requirements.lock.txt
+```
+- 위 코드로 현재 설치된 모든 외부 파이썬 라이브러리들의 버전에 관련된 내용을 한번에 저장할 수 있다는 것을 알았다.
 
 ## 7. 다음 단계
 
-- [ ] 가상환경 생성 및 의존성 설치
-- [ ] VS Code 인터프리터 및 Jupyter 커널 확인
-- [ ] 로컬 Git 초기화 및 원격 저장소 연결
-- [ ] 기상 데이터 출처와 제공 형식 조사
+- [v] 가상환경 생성 및 의존성 설치
+- [v] VS Code 인터프리터 및 Jupyter 커널 확인
+- [v] 로컬 Git 초기화 및 원격 저장소 연결
+- [ ] 기상 데이터 출처와 제공 형식 조사 `<- 이거 진행 예정`
 
 ## 참고 자료
 
