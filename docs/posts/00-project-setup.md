@@ -40,6 +40,20 @@ python -m pip freeze > requirements.lock.txt
 ```
 - 실행완료
 
+---
+
+- 00_environment_check.ipynb 첫번째 블럭 실행
+
+- 실행결과 : 
+```
+/home/mcea/바탕화면/Lucy/프로젝트/knn-weather-forecast/.venv/bin/python
+3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+NumPy: 2.5.5
+Pandas: 3.1.2
+scikit-learn: 1.10.0
+Matplotlib: 3.11.2
+```
+
 ## 6. 시행착오 및 새롭게 학습한 내용
 
 ```bash
@@ -49,9 +63,9 @@ python -m pip freeze > requirements.lock.txt
 
 ## 7. 다음 단계
 
-- [v] 가상환경 생성 및 의존성 설치
-- [v] VS Code 인터프리터 및 Jupyter 커널 확인
-- [v] 로컬 Git 초기화 및 원격 저장소 연결
+- [x] 가상환경 생성 및 의존성 설치
+- [x] VS Code 인터프리터 및 Jupyter 커널 확인
+- [x] 로컬 Git 초기화 및 원격 저장소 연결
 - [ ] 기상 데이터 출처와 제공 형식 조사 `<- 이거 진행 예정`
 
 ## 참고 자료
