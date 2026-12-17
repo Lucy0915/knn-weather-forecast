@@ -86,6 +86,7 @@
 
 ## 실제 반복 사용 시 간결한 프롬프트
 
+```text
 [read / Project 01 — KNN Weather Forecast]
 
 최신 main 커밋 기준으로 학습을 이어간다.
@@ -96,11 +97,12 @@
 - End Point: 자동
 - 설명 깊이: standard
 - 학습 진도: fast
-- 참고: 최신 커밋 및 AGENTS.md, GPT_READ_TEMPLATE.md(프롬프트) 등을 확인
 
-관련된 기능 블록을 한 번에 설명하고, 가능한 한 현재 섹션을 완료한다. 이미 학습한 개념과 기초 문법은 반복하지 않으며, 새로운 개념과 데이터 흐름 및 설계 근거에 집중한다.
+AGENTS.md, GPT_WORKFLOW_TEMPLATE.md 및 해당 작업 모드의 템플릿을 따른다.
 
-기존 코드는 수정하지 않는다. 학습 설명 전문은 docs/chatgpt/에 저장하고 [GPT-docs] 커밋으로 반영한다.
+기존 코드를 수정하지 않는다.
+학습 설명 전문은 docs/chatgpt/에 저장하고 [GPT-docs]로 커밋한다.
+```
 
 ---
 
