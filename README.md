@@ -69,7 +69,7 @@ VS Code에서 `.venv/bin/python`을 Python Interpreter와 Notebook Kernel로 선
 
 | Prefix | 의미 |
 | :--- | :--- |
-| `read` | 기존 코드 또는 GPT생성된 코드를 해석 |
+| `read` | 기존 코드 또는 GPT생성된 코드를 해석, 보다 가독성 있기 위해 코드 수정 |
 | `feat` | 새로운 기능 구현 |
 | `fix` | 오류 수정 |
 | `docs` | 문서 및 학습 기록 작성 |
