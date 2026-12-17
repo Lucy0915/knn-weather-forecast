@@ -34,6 +34,7 @@
 - [Data Dictionary](docs/DATA_DICTIONARY.md)
 - [Original planning notebook](notebooks/00_project_plan.ipynb)
 - [Development post template](docs/templates/POST_TEMPLATE.md)
+- [GPT 작업 모드 및 프롬프트 인덱스](docs/templates/GPT_WORKFLOW_TEMPLATE.md)
 - [Data policy](data/README.md)
 
 ## Environment Setup (Ubuntu Linux 24.04 기준)
