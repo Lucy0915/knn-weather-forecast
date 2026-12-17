@@ -35,6 +35,7 @@
 - [Original planning notebook](notebooks/00_project_plan.ipynb)
 - [Development post template](docs/templates/POST_TEMPLATE.md)
 - [GPT 작업 모드 및 프롬프트 인덱스](docs/templates/GPT_WORKFLOW_TEMPLATE.md)
+- [ChatGPT 프로젝트 지침 및 개정 기록](docs/templates/GPT_PROJECT_INSTRUCTIONS.md)
 - [Data policy](data/README.md)
 
 ## Environment Setup (Ubuntu Linux 24.04 기준)
