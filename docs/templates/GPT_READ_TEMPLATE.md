@@ -28,3 +28,21 @@
 10. 오류나 개선 사항을 발견하면 코드 설명과 구분하여 별도로 제시한다.
 
 한 번에 함수 전체를 설명하지 않고, 기능적으로 연결된 코드 단위로 학습을 진행한다.
+
+
+---
+
+## 간결한 버전
+
+[read / Project 01 - knn-weather-forecast.git]
+
+최신 커밋 기준으로 학습을 이어간다.
+
+- 진행 파일: notebooks/01_data_acquisition.ipynb
+- 위치/섹션: 4. 페이지네이션 및 원본 보존의 collect_period() 함수
+- Start Point: 
+    `rows, total, returned_page, returned_size = decode_page(raw)`
+
+문법, 자료형, 데이터 흐름, 구현 원리 및 설계 근거를 기능적으로 연결된 코드 단위로 설명하라. 기존 코드는 수정하지 않는다.
+
+---
