@@ -14,12 +14,12 @@
 | 예측 범위 | D+1 ~ D+7, 07:00 / 13:00 / 19:00 (KST) |
 | 예측 요소 | 기온, 상대습도, 일별 강수 여부 |
 | 모델 | KNN 직접 구현 및 scikit-learn 비교 |
-| 현재 상태 | 기획 완료, 개발 환경 구성 단계 (데이터 수집 전) |
+| 현재 상태 | 01-01 데이터 확보 진행 중 — ASOS 시간·일자료 2일 시험 성공, 전체 수집 전 |
 
 ## Development Log
 
 - [00. 프로젝트 기획 및 개발 환경 구성](docs/posts/00-project-setup.md)
-- 01. 기상 데이터 확보 및 데이터 명세서 작성 (예정)
+- [01. 기상 데이터 확보 및 데이터 명세서 작성](docs/posts/01_data_acquisition.md) (진행 중: 시험 호출 완료)
 - 02. 탐색적 데이터 분석 및 데이터 전처리 (예정)
 - 03. 특성 공학 및 학습 데이터셋 설계 (예정)
 - 04. KNN 직접 구현 및 모델 학습 (예정)
@@ -30,6 +30,8 @@
 ## Documents
 
 - [Project Plan](docs/PROJECT_PLAN.md)
+- [Study Log — 진행 현황 및 검증 이력](docs/STUDY_LOG.md)
+- [Data Dictionary](docs/DATA_DICTIONARY.md)
 - [Original planning notebook](notebooks/00_project_plan.ipynb)
 - [Development post template](docs/templates/POST_TEMPLATE.md)
 - [Data policy](data/README.md)
@@ -80,6 +82,20 @@ VS Code에서 `.venv/bin/python`을 Python Interpreter와 Notebook Kernel로 선
 | `experiment` | 머신러닝 실험 및 결과 기록 |
 
 data, experiment는 이번 프로젝트에서 추가적으로 사용하도록 제안하는 자체 컨벤션이다.
+
+| 추가 Prefix | 의미 |
+| --- | --- |
+| `[read&test]` | 동일 학습 단위의 코드 해석·가독성 개선 및 실제 시험 |
+| `[GPT-docs]` | GPT 학습 설명 전문 보관 |
+| `[GIT-docs]` | 중간 개발 현황, 검증 결과, 데이터 명세 등 저장소 관리 문서 정비 |
+
+## Current Checkpoint — 2026-12-17
+
+- 검증 기준: [`a886876`](https://github.com/Lucy0915/knn-weather-forecast/commit/a88687613b3f43e1209a341efc565805e4bf8d6d)
+- 대전 ASOS 133, 2025-12-01~02: 시간자료 48행 × 38열(5페이지), 일자료 2행 × 62열(1페이지), 레코드 부족 0건.
+- 시험은 메모리 기반으로 수행되었으며 원본 파일 저장·캐시 재사용·장기간 수집은 아직 검증하지 않았다.
+- 다음: Notebook 6번 수집 기간 분할 및 실행 계획 → 호출 한도 확인 → 한 달 저장 및 재실행 검증 → 전체 수집.
+- `RUN_FULL_COLLECTION = False` 유지. 세부 이력은 [Study Log](docs/STUDY_LOG.md) 참조.
 
 
 ## Results
